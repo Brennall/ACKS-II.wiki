@@ -1,24 +1,3 @@
-Using the following criteria for selection, provide a JSON-formatted structured index of the following chunk of text, ignoring Markdown syntax like bullet points and links. Limit the length of the index to 25 terms:
-a. Relevance to role playing gamers
-b. Word is used frequently
-c. Term is specific and precise
-d. Suggest related terms for cross-referencing
-e. Accommodate professional-level reader comprehension
-f. Consistent, organized and comprehensive results
-g. Proper Names
-
-the format of the JSON should be of the form
-{
-     "1": {
-                 "term": <term>,
-                 "related_terms": [],
-                 "context": []
-      },
-      ...
-}
-
-The text to be indexed is:
-
 #  Chapter 1: Characters
 
 ## Creating a Character
