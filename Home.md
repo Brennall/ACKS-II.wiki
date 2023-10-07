@@ -116,6 +116,26 @@ less than 13, increase to 13. Pick a second and third attribute and roll
 4d6 for each; drop the lowest die and tally the rest. If less than 9,
 increase to 9. Roll 3d6 for each of the remaining three attributes.
 
+  -----------------------------------------------------------------------
+  **Attribute**              
+  -------------------------- --------------------------------------------
+  **Attribute**              **Bonus/Penalty**
+
+  3                          -3
+
+  4 -- 5                     -2
+
+  6 -- 8                     -1
+
+  9 -- 12                    0
+
+  13 -- 15                   +1
+
+  16 -- 17                   +2
+
+  18                         +3
+  -----------------------------------------------------------------------
+
 When complete, your character will have a score ranging from 3 to 18 in
 each of the following abilities. A bonus or penalty is associated with
 each score, as shown on the table below. Add up those bonuses and
@@ -163,6 +183,9 @@ explorers. Apply the Constitution bonus or penalty to each Hit Die
 rolled by the character to determine hit points. Note that a penalty
 here cannot reduce any Hit Die roll to less than 1 point.
 
+**\
+**
+
 **Charisma (CHA):** This attribute measures how well a character can
 influence or even lead people; those with high Charisma are well-liked,
 or at least highly respected. Charisma is a key attribute for bards,
@@ -188,6 +211,19 @@ attribute of at least 9 in a class's key attribute(s) in order to choose
 a particular class. Some classes have additional minimum attribute
 requirements. If so, a character must meet the minimum attribute
 requirements in order to choose a particular class.
+
+  ----------------- -----------------------------------------------------
+  **Key             
+  Attribute:**      
+
+  **Score**         **Experience Adjustment**
+
+  9-12              0
+
+  13-15             +5%
+
+  16-18             +10%
+  ----------------- -----------------------------------------------------
 
 If a character's key attribute is high enough, the character will
 receive a bonus to experience points earned during play. The Ability Key
@@ -472,6 +508,17 @@ and traversing, are discussed later.)
 
 The relationship between the four speeds is shown on the table below.
 
+  -------------------------------------------------------------------------
+  Exploration    Combat Speed         Running Speed   Expedition Speed   
+  Speed                                                                  
+  -------------- -------------------- --------------- ------------------ --
+  120 feet per   40 feet per round    120 feet per    24 miles per day   
+  turn                                round                              
+
+  (Speed) feet   (Speed / 3) feet per (Speed) feet    (Speed / 5) miles  
+  per turn       round                per round       per day            
+  -------------------------------------------------------------------------
+
 Speed is modified by **encumbrance**. Encumbrance indicates how much
 equipment and treasure characters are carrying. Encumbrance is important
 because characters can only carry so much, and if they are heavily
@@ -489,6 +536,23 @@ anywhere from 120 and 210 lbs). The maximum encumbrance any man-sized
 character can carry is 20 stone, plus his Strength modifier.
 
 ### Calculating Encumbrance
+
+  -----------------------------------------------------------------------
+  Item                     Encumbrance in Stone
+  ------------------------ ----------------------------------------------
+  Worn clothing            0 stone
+
+  Armor                    1 stone per point of AC
+
+  Shield                   1 stone per shield
+
+  Typical Item             1 stone per 6 items
+
+  Heavy Item               1 stone or more
+
+  Treasure                 1 stone per 1,000 coins or gems
+  -----------------------------------------------------------------------
+
 If your character is built using a template, your template will indicate
 your character's starting encumbrance. If you are purchasing equipment
 for your character, you will need to calculate your character's
@@ -523,6 +587,29 @@ speed. A character's speed will be affected based on encumbrance, as
 shown on the Character Movement and Encumbrance table, below. For
 additional information on movement, see the **Time and Movement**
 section in the **Adventures** chapter.
+
++-----------------+-----------+------------+-------------+------------+
+| **Character     |           |            |             |            |
+| Speed and       |           |            |             |            |
+| Encumbrance**   |           |            |             |            |
++-----------------+-----------+------------+-------------+------------+
+| **Encumbrance** | **Expl    | **Combat** | **Running** | **Ex       |
+|                 | oration** |            |             | pedition** |
+|                 |           | **Speed**  | **Speed**   |            |
+|                 | **Speed** |            |             | **Speed**  |
++-----------------+-----------+------------+-------------+------------+
+| Up to 5 stone   | 120' per  | 40' per    | 120' per    | 24 miles   |
+|                 | turn      | round      | round       |            |
++-----------------+-----------+------------+-------------+------------+
+| Up to 7 stone   | 90' per   | 30' per    | 90' per     | 18 miles   |
+|                 | turn      | round      | round       |            |
++-----------------+-----------+------------+-------------+------------+
+| Up to 10 stone  | 60' per   | 20' per    | 60' per     | 12 miles   |
+|                 | turn      | round      | round       |            |
++-----------------+-----------+------------+-------------+------------+
+| Up to max       | 30' per   | 10' per    | 30' per     | 6 miles    |
+| capacity        | turn      | round      | round       |            |
++-----------------+-----------+------------+-------------+------------+
 
 EXAMPLE: Marcus is carrying a two-handed sword (1 heavy item), a
 crossbow (1 item), a mace (1 item), 2 daggers (1 item each), 1 week's
@@ -597,10 +684,54 @@ character, but an ***ACKS*** campaign can span many game years of time,
 during which adventurers can grow old and die. In addition, some
 monsters and magic can cause premature aging and death.
 
+  ------------- ------------ ------------- ------------ --------------- ------------
+  **Character                                                           
+  Starting                                                              
+  Age**                                                                 
+
+  **Class**     **Starting   **Class**     **Starting   **Class**       **Starting
+                Age**                      Age**                        Age**
+
+  Assassin      17 + 1d6     Dwarven       23 + 3d4     Nobiran         17 + 3d6
+                             Vaultguard                 Wonderworker    
+
+  Barbarian     17 + 1d6     Elven         75 + 5d4     Priestess       17 + 1d6
+                             Nightblade                                 
+
+  Bard          17 + 1d6     Elven         75 + 5d4     Shaman          17 + 1d6
+                             Spellsword                                 
+
+  Bladedancer   17 + 1d6     Explorer      17 + 1d6     Thief           17 + 1d6
+
+  Crusader      17 + 1d6     Fighter       17 + 1d6     Venturer        17 + 2d4
+
+  Dwarven       25 + 2d8     Mage          17 + 3d6     Zaharan         17 + 2d6
+  Craftpriest                                           Ruinguard       
+  ------------- ------------ ------------- ------------ --------------- ------------
+
 The **Character Aging** table shows the lifespan of the human,
 demi-human, and humanoid races, broken into five age categories (Youth,
 Adult, Middle Aged, Old, and Ancient). Elves, being ageless, never
 progress past adult.
+
+  ------------- ----------- ----------- ---------------- ---------- -------------
+  **Character                                                       
+  Aging**                                                           
+
+  **Race**      **Youth**   **Adult**   **Middle Aged**  **Old**    **Ancient**
+
+  Beastman      12 -- 15    16 -- 30    31 -- 45         46 -- 60   61 -- 75
+
+  Dwarf         15 -- 25    26 -- 50    51 -- 75         76 -- 115  116 -- 150
+
+  Elf           15 -- 50    51 -- 200   \-               \-         \-
+
+  Human         13 -- 17    18 -- 35    36 -- 55         56 -- 75   76 -- 95
+
+  Nobiran       13 -- 17    18 -- 200   \-               \-         \-
+
+  Zaharan       13 -- 17    18 -- 35    36 -- 55         56 -- 75   76 -- 95
+  ------------- ----------- ----------- ---------------- ---------- -------------
 
 At each stage, progressively adjust the character's ability scores as
 noted on the **Ability Score Adjustments by Age** table. For characters
@@ -608,6 +739,32 @@ generated at an already advanced age, the cumulative ability score
 adjustments appropriate to the character's age can be used. Ability
 score adjustments from aging cannot reduce an ability score below a
 class minimum, and in no case lower than 3.
+
++------------+----------------------------+----------------------------+
+| **Ability  |                            |                            |
+| Score      |                            |                            |
+| A          |                            |                            |
+| djustments |                            |                            |
+| by Age**   |                            |                            |
++------------+----------------------------+----------------------------+
+| **Age**    | **Progressive Ability**    | **Cumulative Ability**     |
+|            |                            |                            |
+| **         | **Score Adjustments**      | **Score Adjustments**      |
+| Category** |                            |                            |
++------------+----------------------------+----------------------------+
+| Youth      | -2 STR, -2 INT, -2 WIS     | -2 STR, -2 INT, -2 WIS     |
++------------+----------------------------+----------------------------+
+| Adult      | +2 STR, +2 INT, +2 WIS     | No adjustments             |
++------------+----------------------------+----------------------------+
+| Middle     | -2 STR, -2 DEX, -2 CON     | -2 STR, -2 DEX, -2 CON     |
+| Aged       |                            |                            |
++------------+----------------------------+----------------------------+
+| Old        | -2 STR, -2 DEX, -2 CON, -2 | -4 STR, -4 DEX, -4 CON, -2 |
+|            | CHA                        | CHA                        |
++------------+----------------------------+----------------------------+
+| Ancient    | -2 STR, -2 DEX, -2 CON, -2 | -6 STR, -6 DEX, -6 CON, -4 |
+|            | CHA                        | CHA                        |
++------------+----------------------------+----------------------------+
 
 ### Death from Old Age
 
@@ -642,6 +799,18 @@ man-sized, large, huge, gigantic, colossal. The table below shows the
 typical range of heights and weights for each size category. All of the
 playable races in this book are **man-sized**. On your character sheet,
 you should record your size as man-sized and weight as 15 stone.
+
+  -------------------------------------------------------------------------------------------
+  **Weight**          **3 stone   **4 to 40   **41 to 200 **201 to    **801 to    **More than
+                      or less**   stone**     stone**     800 stone** 3200        3200 st**
+                                                                      stone**     
+  ------------------- ----------- ----------- ----------- ----------- ----------- -----------
+  **Size Category**   Small       Man-Sized   Large       Huge        Gigantic    Colossal
+
+  **Length/Height**   Less than   Less than   8' to 12'   12' to 20'  20' to 32'  32' or more
+                      2'          8'          long/tall   long/tall   long/tall   long/tall
+                      long/tall   long/tall                                       
+  -------------------------------------------------------------------------------------------
 
 ### Alignment
 
